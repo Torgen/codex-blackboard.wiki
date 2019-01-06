@@ -95,7 +95,8 @@ RUNNING ON ANOTHER CLOUD PROVIDER OR A PHYSICAL MACHINE
 Even if not running your VM on Compute Engine, you will need to follow steps 1-3 above to enable the Drive API. After 
 creating a VM on whichever cloud provider you're using, but before running the install script, download a JSON key for the
 service account you created and put it somewhere on the VM (/etc is good). Make it world readable. During step 8, 
-uncomment GOOGLE_APPLICATION_CREDENTIALS in /etc/codex-common.env and set it to the path to your json file.
+uncomment `GOOGLE_APPLICATION_CREDENTIALS` in `/etc/codex-common.env` and set it to the path to your json file.
+
 As written, the blackboard will run as nobody, which is why you need to make the key world-readable. If this is a machine multiple users have access to, you can change the user the blackboard runs as in `/etc/systemd/system/codex@.service` and
 `/etc/systemd/system/codex-batch.service`, after which you can make the file readable only by that user. Run `sudo 
 systemctl daemon-reload` after making that change.
