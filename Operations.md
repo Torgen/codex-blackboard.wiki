@@ -43,8 +43,7 @@ resources.
      primary reason to use more would be for throughput, as a virtual SSD twice the size gets twice as large a share of
      the throughput of the native drive. Again, this will cost pennies for the hunt weekend, so why not give it more than
      it needs?
-   * OS: I use the latest LTS release of Ubuntu, which is currently 18.04. You can use some other Linux distro if you
-     want, but know that I haven't tested with it. Use a release recent enough that it uses systemd.
+   * OS: Use Ubuntu 18.04LTS. The install script uses the MongoDB repo for bionic, and installation may fail for other distros.
    * Service Account: Use the one you created in the previous step.
    * Location: Somewhere close to your users. Assuming a large fraction of them are in Cambridge, MA, that means one of 
      the `us-east` zones.
@@ -100,6 +99,8 @@ uncomment `GOOGLE_APPLICATION_CREDENTIALS` in `/etc/codex-common.env` and set it
 As written, the blackboard will run as nobody, which is why you need to make the key world-readable. If this is a machine multiple users have access to, you can change the user the blackboard runs as in `/etc/systemd/system/codex@.service` and
 `/etc/systemd/system/codex-batch.service`, after which you can make the file readable only by that user. Run `sudo 
 systemctl daemon-reload` after making that change.
+
+The install script assumes it should use the MongoDB repo for Ubuntu 18.04. If this is not the release you are using, you will have to look up the installation instructions on the MongoDB website. You will also have to manually perform the steps in the script rather than running it directly. In the worst case, if your machine doesn't use systemd, you may have to write your own init scripts.
 
 UPDATING
 ========
