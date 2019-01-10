@@ -96,6 +96,14 @@ puzzle's chat room via the link in the bot's message. Once you've successfully m
 not stuck by saying `bot unstuck` or by clicking the button in the header. This is probably not a good role to combine
 with being on-call for callins or adding new puzzles.
 
+Announcements
+=============
+You can announce something to all users who have turned on notifications and have the announcements stream enabled with the `announce` bot command.
+```
+/msg bot announce The hunt has started!
+```
+The message will also appear in the latest updates panel in the header for users who don't have the notification enabled.
+
 Polls
 =====
 Should we be given a choice at some point, such as which round to unlock, which puzzle to spend a free solve on, or where to get dinner, you can solicit the team's input with a poll. This is a bot command like any other, but because the poll will appear to be said by you, you may want to send it to the bot as a private message to avoid apparent redundancy.
