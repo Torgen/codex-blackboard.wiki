@@ -12,7 +12,7 @@ The call-in queue is located at the /callins route relative to the blackboard ro
 front page, but the sidebar menu that appears when you click the floating button at the bottom left contains a link to it.
 
 Depending on the hunt, the phone number to be called back at by HQ may either be a global setting, or entered with each
-call-in. Determine which it is when you go on call, and if necessary enter your phone number in the settings.
+call-in. Determine which it is when you go on call, and if necessary enter your phone number in the settings. Also, saying in the chat room on the callins page, "I am on call", and starring it (and unstarring any previous declaration) will ensure everyone know someone is doing the job.
 
 A sound will play when a new call-in arrives; you will also get a desktop notification if you enabled them for the 
 "Callins" event type, which is recommended. A button with three icons at the end of the answer will copy it to your
