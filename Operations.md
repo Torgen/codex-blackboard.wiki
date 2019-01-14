@@ -59,10 +59,7 @@ resources.
    Where ZONE and INSTANCE_NAME are the zone and name of your instance. Then start your instance again. This is necessary
    so that the app can use application default credentials to access the drive API.
 7. SSH into the instance and run `git clone https://github.com/Torgen/codex-blackboard`. Change to the codex-blackboard
-   directory. If you want to use the Multi-Meta version of the blackboard and
-   [this pull request](https://github.com/Torgen/codex-blackboard/pull/74) hasn't been merged yet, run
-   `git checkout multimeta`. Note that regardless of which features you want in your version of the blackboard,
-   [the upstream repo](http://github.com/cjb/codex-blackboard) doesn't support application default credentials yet.
+   directory.
 8. Run `private/install.sh`. It will have the following interactive steps:
     * Giving you a chance to abort so you can create an XFS partition for MongoDB. I added this step because MongoDB
       complains about it if it's not running in an XFS partition, but it works fine on the default filesystem. If you want
