@@ -66,7 +66,7 @@ resources.
       to do this, follow the instructions on [Adding a persistent disk to a compute engine
       instance](https://cloud.google.com/compute/docs/disks/add-persistent-disk).
     * It will ask for a hostname. Give it the one you created the A record for in step 5.
-    * It will open some config files and give you a chance to edit them. The possible settings are well documented; the
+    * It will open some config files and give you a chance to edit them. The config files are .env files as used by systemd. These files can use both `#` and `;` to denote comments. In my usage, `#` is used for explanatory comments and `;` is used for settings which are not set, typically because they are optional and their correct values can't be determined automatically. If you set one of these, you must remove the leading `;` or your change will have no effect. The possible settings are well documented; the
       most important are:
       * `DRIVE_OWNER_NAME` and `DRIVE_OWNER_ACCOUNT`: The blackboard always shares its created drive folders with a human
         account. Set these to the display name and email address of that account respectively. If you don't set these, it
