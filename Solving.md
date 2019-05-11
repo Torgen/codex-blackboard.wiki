@@ -81,6 +81,7 @@ Puzzles support tags, which are an arbitrary key-value store. Some keys are mean
 * Meta *: For metapuzzles, if there is something about the answers to the puzzles that feed into a meta--for example,
   their answers are the names of Barbie's friends and family--you can set it any tag that starts with the word "meta" and
   it will be displayed alongside the tags of all puzzles that feed into the meta on their puzzle pages.
+
 Other tags show up in the main blackboard table and the puzzle info pane, and can be used to remember and communicate
 structured info. For example, you could set "theme" to "baseball" so that a baseball fan looking for a puzzle to work on will be drawn to this puzzle.
 
