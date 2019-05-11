@@ -62,6 +62,8 @@ URL next to the "Hunt Site Link" label in the puzzle's table entry, then paste t
 say: `bot set link for ROUND OR PUZZLE NAME to URL`. In the chat room for the round or puzzle, you can elide the `for
 ROUND OR PUZZLE NAME` part.
 
+If you have time, try to determine if the new puzzle has any of the mechanics described on the [Mechanics](Mechanics) page. A dropdown with checkboxes for these mechanics is available both in the info pane on the puzzle page, and in the puzzle's table row when in edit mode on the blackboard's top page. (There are no bot commands for managing mechanics.)
+
 If a meta has a strongly associated color (e.g. the emotions in the 2018 hunt or the character classes in the 2017 hunt),
 you can set its color on the blackboard. Set the color to the fully saturated tone; the blackboard will worry about
 generating a lighter version. Using the UI, click the label with a + icon with the "add a tag" tooltip. Set the name to
