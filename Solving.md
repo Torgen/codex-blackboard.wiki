@@ -15,6 +15,10 @@ impersonate one another. Similarly, once someone has the team password they can 
 someone can't be banned for misbehaving other than by changing the team password and deleting everyone's continuation
 tokens from the database.
 
+Favorites
+=========
+At the top of the blackboard is a dropdown containing a list of mechanics. A summary of the meaning of each can be found [here](./Mechanics). Selecting one or more will cause puzzles which are marked as involving those mechanics to appear in a special "Favorite Puzzles" section above all other rounds. Regardless of its mechanics, you can make a specific puzzle show up in that section by clicking the heart either in its grid row or on its puzzle info panel. If you enable notifications, you can be notified when a puzzle has one or more mechanics you have marked as your favorites, so you don't miss it.
+
 Notifications
 =============
 You can opt into desktop notifications by clicking the "Enable Notifications" button at the top of the blackboard. This
@@ -24,8 +28,9 @@ of events you wish to receive notifications for:
 * Answers: A puzzle was correctly answered. The answer will be included in the message. Enabled by default.
 * Callins: Someone is requesting an answer be called in for a puzzle. The answer will be included in the message.
   Disabled by default.
-* New Puzzles: A puzzle was unlocked. Enabled by default.
+* New Puzzles: A puzzle was unlocked. Disabled by default.
 * Stuck Puzzles: A puzzle was marked as stuck. Disabled by default.
+* Favorite Mechanics: A puzzle had a mechanic you marked as one of your favorites added to it. Enabled by default, but only effective if you select at least one favorite mechanic. Clicking this notification will take you to its puzzle page.
 
 Main Chat
 =========
@@ -77,10 +82,15 @@ Puzzles support tags, which are an arbitrary key-value store. Some keys are mean
   their answers are the names of Barbie's friends and family--you can set it any tag that starts with the word "meta" and
   it will be displayed alongside the tags of all puzzles that feed into the meta on their puzzle pages.
 Other tags show up in the main blackboard table and the puzzle info pane, and can be used to remember and communicate
-structured info. For examble, you could set "cryptics" to "true" so let people know a puzzle involves cryptic clues.
+structured info. For example, you could set "theme" to "baseball" so that a baseball fan looking for a puzzle to work on will be drawn to this puzzle.
 
 There is a dialog for setting the status tag to "stuck" that includes information about how you're stuck. For most tags,
-you will set them using the chat bot. For example, say `bot set cryptics to true` in the puzzle's chat room.
+you will set them using the chat bot. For example, say `bot set theme to baseball` in the puzzle's chat room.
+
+Mechanics
+---------
+
+There is a dropdown menu in the puzzle info panel labeled `Mechanics` containing some recurring mechanics, listed [here](./Mechanics). If you find a puzzle has one of these mechanics, check it in the dropdown so that your team members who like puzzles with those mechanics can be notified that their skills are required.
 
 Answering
 ---------
