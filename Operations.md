@@ -68,13 +68,11 @@ resources.
     * It will ask for a hostname. Give it the one you created the A record for in step 5.
     * It will open some config files and give you a chance to edit them. The config files are .env files as used by systemd. These files can use both `#` and `;` to denote comments. In my usage, `#` is used for explanatory comments and `;` is used for settings which are not set, typically because they are optional and their correct values can't be determined automatically. If you set one of these, you must remove the leading `;` or your change will have no effect. The possible settings are well documented; the
       most important are:
-      * `DRIVE_OWNER_NAME` and `DRIVE_OWNER_ACCOUNT`: The blackboard always shares its created drive folders with a human
-        account. Set these to the display name and email address of that account respectively. If you don't set these, it
-        will share your files with me, which you may not want.
+      * `DRIVE_OWNER_ACCOUNT`: If you want all documents and folders the blackboard creates to be shared with you, set DRIVE_OWNER_ACCOUNT to the email address to share them with.
       * `TEAM_PASSWORD`: The shared password all users will use to login. If you don't set it, the password will be empty.
       * `DRIVE_FOLDER_NAME`: The name of the top-level drive folder. If you use the blackboard for multiple hunts, you
         want this set to a different value for each so puzzles with coincidentally the same name don't use the same
-        spreadsheet. (I'm looking at you, Potlines.)
+        spreadsheet. (I'm looking at you, Potlines.) If you don't set it, it will default to `MIT Mystery Hunt` plus the current year.
     * Certbot will ask for an email address, and for permission to contact you. Note that Let's Encrypt certificates last
       90 days, and the hunt lasts ~3, so to simplify the dependency cycle, I generate a certificate in direct mode. It
       will not renew automatically because nginx will be using that port later. If you want automatic renewals, you can
