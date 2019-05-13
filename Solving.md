@@ -25,11 +25,10 @@ You can opt into desktop notifications by clicking the "Enable Notifications" bu
 will trigger the browser's notification permission dialog. Once you've enabled notifications, you can choose which types
 of events you wish to receive notifications for:
 * Announcements: General messages for everyone. Enabled by default.
-* Answers: A puzzle was correctly answered. The answer will be included in the message. Enabled by default.
-* Callins: Someone is requesting an answer be called in for a puzzle. The answer will be included in the message.
-  Disabled by default.
-* New Puzzles: A puzzle was unlocked. Disabled by default.
-* Stuck Puzzles: A puzzle was marked as stuck. Disabled by default.
+* Answers: A puzzle was correctly answered. The answer will be included in the message. Enabled by default. Clicking this notification will take you to the puzzle page.
+* Callins: Someone is requesting an answer be called in for a puzzle. The answer will be included in the message. Disabled by default. Clicking this notification will take you to the call-ins page.
+* New Puzzles: A puzzle was unlocked. Disabled by default. Clicking this notification will take you to the puzzle page.
+* Stuck Puzzles: A puzzle was marked as stuck. Disabled by default. Clicking this notification will take you to the puzzle page.
 * Favorite Mechanics: A puzzle had a mechanic you marked as one of your favorites added to it. Enabled by default, but only effective if you select at least one favorite mechanic. Clicking this notification will take you to its puzzle page.
 
 Main Chat
