@@ -8,7 +8,7 @@ doesn't feel like they spent the entire hunt e.g. answering phones.
 
 First Shift
 ===========
-If you're oncall when the hunt starts, there are some [dynamic settings](Dynamic Settings) you will want to set, as they will improve the experience for yourself, future oncalls, and your solvers. Set them as appropriate as soon as you know the appropriate values.
+If you're oncall when the hunt starts, there are some [dynamic settings](DynamicSettings) you will want to set, as they will improve the experience for yourself, future oncalls, and your solvers. Set them as appropriate as soon as you know the appropriate values.
 
 Calling In Answers
 ==================
