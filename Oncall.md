@@ -6,6 +6,10 @@ person. Being on-call makes it difficult to dive deeply into a puzzle, as you wi
 perform the on-call task. As such, shift lengths should be limited and ideally scheduled in advance so that someone
 doesn't feel like they spent the entire hunt e.g. answering phones.
 
+First Shift
+===========
+If you're oncall when the hunt starts, there are some [dynamic settings](DynamicSettings) you will want to set, as they will improve the experience for yourself, future oncalls, and your solvers. Set them as appropriate as soon as you know the appropriate values.
+
 Calling In Answers
 ==================
 The call-in queue is located at the /callins route relative to the blackboard root. There is no direct link there from the
