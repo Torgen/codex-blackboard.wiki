@@ -13,7 +13,7 @@ If you're oncall when the hunt starts, there are some [dynamic settings](Dynamic
 Calling In Answers
 ==================
 The call-in queue is located at the /callins route relative to the blackboard root. There is no direct link there from the
-front page, but the sidebar menu that appears when you click the floating button at the bottom left contains a link to it.
+front page, but the sidebar menu that appears when you click the floating button at the bottom left contains a link to it. Also, if you enable notifications for the 'Callins' stream, clicking a callin notification will take you to the callins page.
 
 Depending on the hunt, the phone number to be called back at by HQ may either be a global setting, or entered with each
 call-in. Determine which it is when you go on call, and if necessary enter your phone number in the settings. Also, saying in the chat room on the callins page, "I am on call", and starring it (and unstarring any previous declaration) will ensure everyone know someone is doing the job.
@@ -94,7 +94,7 @@ Unsticking Puzzles
 ==================
 When a puzzle is marked as stuck, the bot will notify the main chat room, and everyone with stuck puzzle notifications
 turned on will get a desktop notification. If you're particularly good at finding next steps or extractions, join the
-puzzle's chat room via the link in the bot's message. Once you've successfully made progress, you can mark the puzzle as
+puzzle's chat room via the link in the bot's message or by clicking the desktop notification. Once you've successfully made progress, you can mark the puzzle as
 not stuck by saying `bot unstuck` or by clicking the button in the header. This is probably not a good role to combine
 with being on-call for callins or adding new puzzles.
 
