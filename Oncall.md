@@ -34,6 +34,13 @@ the "That was easy!" sound.
 As solving a puzzle tends to lead to unlocking puzzles, if you are on call for both callins and adding puzzles, now is a
 good time to check if there are any new ones.
 
+Alternate Call-in Types
+-----------------------
+Besides answers, there are three other types of call-ins you may see in the queue:
+* Interaction Requests may be provided immediately on unlock, or require solving to extract. They may cause HQ to deliver an artifact or pose a creative challenge to the team. Recent hunts have had a separate form to enter these phrases besides the standard answer form, so use that form instead if it is available. If HQ provides a response, such as detailed instructions or a time when the artifact will be delivered, enter it in the provided text box before marking the request as accepted or refused.
+* Messages to HQ are for any other kind of contact, which may include spending hint currency or reporting an apparent error in a puzzle. Recent hunts have had a separate form to enter these messages, so use it if applicable. You may have to interpret this message rather than simply pasting it into the form.
+* Expected Callbacks are for when HQ will be contacting you without you having to do something. For example, if HQ assigned the team a creative task with a Dropbox to submit it to, the team may submit to that dropbox directly, then use this call-in type to tell you that they have done so.
+
 Adding Puzzles
 ==============
 Everything in this section can be done either via the UI or the chat bot. To put the UI into edit mode, click the unlock
