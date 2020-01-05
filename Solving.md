@@ -96,10 +96,16 @@ Answering
 ---------
 Even though every puzzle page has a link to enter an answer on it, don't enter answers yourself. HQ calls back to confirm
 answers, and whoever is answering the phone needs to know that a callback is coming. Also, HQ may slow the speed of
-callbacks if the team is calling in too many wrong answers to discourage blind guessing. Instead use the callin queue:
+callbacks if the team is calling in too many wrong answers to discourage blind guessing. Instead use the call-in queue:
 `bot call in answer` in the puzzle's chat room. Whoever is oncall will enter the answer and mark your attempt as correct
 or not. This also lets them know when they need to check for new puzzles to input. You can mark that an answer was
 provided (e.g. because you were given it following a creative exercise) or a backsolve by appending the word "provided" or
 "backsolved" to the bot command. If a puzzle answer ends with one of those words, quote the whole answer.
 
-There is also a dialog that calls in an answer, but all it does is enter the appropriate command in the chat room.
+Sometimes a puzzle generates a phrase which you have to call in which is not the answer. Often this describes some kind of creative task which must be completed, but it can also be used when HQ needs to deliver some physical artifact, and they want to do so when you are ready to receive it, and not the moment you unlock the puzzle. For this type of call-in, use the command `bot request interaction message`. Recent hunts have provided a separate form for this type of call-in, and this ensures the on-call knows to enter it in that box. Also, when it is accepted, they will not accidentally set the answer to the puzzle to the given string, and they can enter any response directly from the call-ins page.
+
+If you need to interact with HQ for any other reason, such as reporting a mistake, telling them you're stuck for reasons beyond your control, or requesting that hint points be spent, use the command `bot tell hq message`.
+
+If you expect HQ to call the current on-call for some reason that doesn't require the on-call to take any action, you can add a no-op entry to the queue with the command `bot expect callback reason`. For example, if the creative task told you to upload a video to a dropbox link, you may do that yourself (instead of requiring the on-call to download a large video, then upload it), then use this call-in type to tell the on-call that you have done so and HQ will be calling about it.
+
+There is also a dialog that creates call-ins of all four types.
