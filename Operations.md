@@ -73,6 +73,14 @@ resources.
       * `DRIVE_FOLDER_NAME`: The name of the top-level drive folder. If you use the blackboard for multiple hunts, you
         want this set to a different value for each so puzzles with coincidentally the same name don't use the same
         spreadsheet. (I'm looking at you, Potlines.) If you don't set it, it will default to `MIT Mystery Hunt` plus the current year.
+      * `METEOR_SETTINGS`: Almost every server-side setting can be set in this JSON object. (It is the equivalent of the `settings.json` file you might use when running locally in development mode, or if you use Galaxy); client-side settings must be set in the `public` sub-object. The relevant keys under `public` are:
+        * `chatName`: The name of the general chatroom.
+        * `defaultHost`: When generating a gravatar for a user who didn't enter an email address, this is used as the host part.
+        * `initialChatLimit`: Maximum number of messages to load in a chat room when a user joins. Defaults to 200.
+        * `chatLimitIncrement`: Number of additional messages to load in a chat room each time a user clicks the "load more" button. Defaults to 100.
+        * `namePlaceholder`: On the login screen, the example name in the Real Name box.
+        * `teamName`: The name of the team as it will appear at the top of the blackboard.
+        * `whoseGitHub`: The hamburger menu has a link to the issues page on GitHub. This controls which fork of the repo the link points at.
     * Certbot will ask for an email address, and for permission to contact you. Note that Let's Encrypt certificates last
       90 days, and the hunt lasts ~3, so to simplify the dependency cycle, I generate a certificate in direct mode. It
       will not renew automatically because nginx will be using that port later. If you want automatic renewals, you can
