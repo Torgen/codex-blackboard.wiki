@@ -6,6 +6,10 @@ person. Being on-call makes it difficult to dive deeply into a puzzle, as you wi
 perform the on-call task. As such, shift lengths should be limited and ideally scheduled in advance so that someone
 doesn't feel like they spent the entire hunt e.g. answering phones.
 
+Status Graph
+============
+If you're solving in a room with a projector or other large communal display, the blackboard has a status graph mode which displays a graphical representation of the team's progress in the hunt. There isn't a link to it from the blackboard itself because for the sake of maximizing display area it has very little UI. You can reach it at the `/graph` path. How to get it onto the display will depend on whether you can use the projector as an additional monitor, or whether it supports casting or Google Hangouts.
+
 First Shift
 ===========
 If you're oncall when the hunt starts, there are some [dynamic settings](Dynamic-Settings) you will want to set, as they will improve the experience for yourself, future oncalls, and your solvers. Set them as appropriate as soon as you know the appropriate values.
