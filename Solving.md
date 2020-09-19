@@ -41,7 +41,8 @@ doing, this is a good place to ask.
 Shut up, Bot!
 -------------
 The bot has some just-for-fun plugins installed, like a meme generator. If you would rather not see these messages, the
-robot icon in the header lets you mute them. You will still see important bot messages, such as announcing solved puzzles.
+blue display options box, next to the favorites and notifications options on the top blackboard page and in the header on
+other pages, contains a `Mute Bot Tomfoolery` option that will hide these.
 
 Quips
 -----
