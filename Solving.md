@@ -31,6 +31,18 @@ of events you wish to receive notifications for:
 * Stuck Puzzles: A puzzle was marked as stuck. Disabled by default. Clicking this notification will take you to the puzzle page.
 * Favorite Mechanics: A puzzle had a mechanic you marked as one of your favorites added to it. Enabled by default, but only effective if you select at least one favorite mechanic. Clicking this notification will take you to its puzzle page.
 
+Jitsi Meetings
+==============
+The default server settings will embed a Jitsi video call below the chat on every page with a chat sidebar. For convenience,
+and because the meeting itself renders reasonably in a small window but the welcome page doesn't, you will join the room for
+the puzzle automatically, with audio and video muted. You can choose not to have audio and/or video muted by default with the
+appropriate options in the Settings dropdown menu. Navigating to a new puzzle or the blackboard will also join the new page's
+Jitsi meeting.
+
+To avoid feedback loops and multi-room cacophony, if you already have a Blackboard tab/window open with an active Jitsi meeting,
+any new tabs you open will not join Jitsi. The video button in the chat line will boot any other tab out of its meeting, then join
+in the current tab.
+
 Main Chat
 =========
 The header on almost every page includes a mini summary of the main chat room. The "more" link will expand that room to
