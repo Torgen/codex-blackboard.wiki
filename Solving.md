@@ -71,6 +71,7 @@ and the chatroom on the bottom right. You can resize the panes; your changes wil
 entry for the puzzle in the header let you change the view--you can switch to a Google Doc or the puzzle on the left, make
 the chat full height and move the puzzle info to the left, or make the chat take up the whole window. The breadcrumbs also
 include any metapuzzles your current puzzle feeds into directly or indirectly, and the top level blackboard.
+In the spreadsheet, doc, and puzzle info views, a box in the top right corner contains a link to full screen view, which hides the header and all the browser chrome to maximize your solving space. On the spreadsheet and doc views, the box also contains a link to open the file in a new tab.
 
 Solving
 -------
