@@ -23,3 +23,9 @@ Format: boolean
 Unless it was disabled with an environment variable, there is a Hubot module that generates memes for common patterns. This setting controls the maximum length of the regular expression match that can generate a meme. You might increase it before the hunt starts while people are playing around and decrease it to a reasonable limit to avoid annoying people with long memes that match a tiny subset of a long message later.
 
 Format: integer
+
+# Static Jitsi Room
+
+If a Jitsi server is enabled, this is appended to the team name to make the room used for the blackboard and callins pages. If you set it to the empty string, those pages won't have a room.
+
+Format: string; a single URL path component.
